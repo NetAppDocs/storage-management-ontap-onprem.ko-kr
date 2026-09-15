@@ -4,6 +4,7 @@
 
 
 
+[[usability-enhancements-when-viewing-ontap-systems-from-netapp-console-standard-mode-only]]
 === NetApp Console 에서 ONTAP 시스템을 볼 때 사용성이 향상되었습니다(표준 모드에만 해당).
 
 NetApp Console 의 *시스템* 페이지에서 볼륨 및 클러스터 관리 시 명확성과 사용 편의성이 향상되었습니다.  이번 업데이트는 최신 ONTAP 버전의 시스템 관리자와 사용자 경험을 더욱 유사하게 만들고 탐색을 간소화합니다.

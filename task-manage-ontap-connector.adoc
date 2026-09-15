@@ -27,6 +27,7 @@ image:screenshot-connector-we.png["콘솔 에이전트로 클러스터를 검색
 
 
 
+[[create-flexvol-volumes-from-the-netapp-console]]
 == NetApp Console 에서 FlexVol 볼륨 생성
 
 콘솔 에이전트를 사용하여 온프레미스 ONTAP 클러스터를 콘솔에 추가한 후 콘솔에서 직접 FlexVol 볼륨을 프로비저닝하고 관리할 수 있습니다.
@@ -80,6 +81,7 @@ image:screenshot-connector-we.png["콘솔 에이전트로 클러스터를 검색
 
 
 
+[[create-flexgroup-volumes-with-the-netapp-console-api]]
 == NetApp Console API를 사용하여 FlexGroup 볼륨 만들기
 
 NetApp Console API를 사용하여 FlexGroup 볼륨을 생성할 수 있습니다.  FlexGroup 볼륨은 자동 부하 분산과 함께 높은 성능을 제공하는 확장형 볼륨입니다.
@@ -90,12 +92,14 @@ NetApp Console API를 사용하여 FlexGroup 볼륨을 생성할 수 있습니�
 
 
 
+[[access-ontap-system-manager-from-netapp-console]]
 == NetApp Console 에서 ONTAP 시스템 관리자에 액세스
 
 콘솔 내에서 ONTAP 시스템 관리자 인터페이스에 직접 액세스할 수 있습니다.
 
 
 
+[[features]]
 === 특징
 
 콘솔에서 ONTAP 시스템 관리자에 액세스하면 다음과 같은 추가 관리 기능을 사용할 수 있습니다.
@@ -124,6 +128,7 @@ SAN 이니시에이터 그룹과 NFS 클라이언트를 설정합니다.
 
 
 
+[[supported-configurations]]
 === 지원되는 구성
 
 9.10.0 이상을 실행하는 온프레미스 ONTAP 클러스터에서는 System Manager를 통한 고급 관리가 지원됩니다.
@@ -132,6 +137,7 @@ GovCloud 지역이나 아웃바운드 인터넷 액세스가 없는 지역에서
 
 
 
+[[limitations]]
 === 제한 사항
 
 콘솔을 통해 ONTAP System Manager에 액세스할 경우 온프레미스 ONTAP 클러스터에서는 몇 가지 System Manager 기능이 지원되지 않습니다.
@@ -140,6 +146,7 @@ link:reference-limitations.html["제한 사항 목록을 검토하세요"] .
 
 
 
+[[access-ontap-system-manager-from-netapp-console]]
 === NetApp Console 에서 ONTAP 시스템 관리자에 액세스
 
 시스템의 시스템 관리자를 엽니다.
@@ -154,6 +161,7 @@ link:reference-limitations.html["제한 사항 목록을 검토하세요"] .
 
 
 
+[[get-help-with-system-manager]]
 === 시스템 관리자에 대한 도움말 받기
 
 ONTAP 과 함께 System Manager를 사용하는 데 도움이 필요한 경우 다음을 참조하세요. https://docs.netapp.com/us-en/ontap/index.html["ONTAP 문서"^] 단계별 지침을 확인하세요.  도움이 될 만한 몇 가지 링크를 소개합니다.
@@ -165,6 +173,7 @@ ONTAP 과 함께 System Manager를 사용하는 데 도움이 필요한 경우 �
 
 
 
+[[enable-netapp-data-services]]
 == NetApp 데이터 서비스 활성화
 
 시스템에서 NetApp 데이터 서비스를 활성화하여 데이터 복제, 데이터 백업, 데이터 계층화 등의 작업을 수행하세요.

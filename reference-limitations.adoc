@@ -18,6 +18,7 @@ summary: 알려진 제한 사항은 이 제품 릴리스에서 지원하지 않�
 
 
 
+[[limitations-related-to-asa-r2-systems]]
 == ASA r2 시스템과 관련된 제한 사항
 
 NetApp ASA r2 시스템을 검색한 후 시스템 관리자로 이동하게 됩니다.
@@ -28,12 +29,14 @@ https://docs.netapp.com/us-en/asa-r2/index.html["ASA r2 시스템에 대해 자�
 
 
 
+[[unsupported-clusters]]
 == 지원되지 않는 클러스터
 
 SAML 인증으로 구성된 온프레미스 ONTAP 클러스터는 콘솔에서 지원되지 않습니다.
 
 
 
+[[system-manager-limitations]]
 == 시스템 관리자 제한 사항
 
 다음 시스템 관리자 기능은 콘솔에서 지원되지 않습니다.
