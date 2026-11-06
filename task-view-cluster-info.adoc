@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-view-cluster-info.html 
 keywords: software contract, hardware contract, contracts, expiration date, expired, software contract 
-summary: 온프레미스 ONTAP 클러스터 각각에 대한 계약 세부 정보는 *구독 및 라이선스* 페이지에서 확인할 수 있습니다. 
+summary: 온프레미스 ONTAP 클러스터 각각에 대한 계약 세부 정보는 구독 및 라이선스 페이지에서 확인할 수 있습니다. 
 ---
 = 클러스터 정보 및 계약 세부 정보 보기
 :hardbreaks:
